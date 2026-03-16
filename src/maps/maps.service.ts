@@ -27,6 +27,7 @@ export class MapsService {
 
     const browser = await puppeteer.launch({
       headless: false,
+      // executablePath: 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
       executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
       args: [
         "--no-sandbox",

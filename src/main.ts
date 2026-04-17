@@ -12,7 +12,7 @@ async function bootstrap() {
   const csvService = app.get(CsvMapsService);
 
   const COUNTRY = "Egypt";
-  const CATEGORY = "Pilates Studio";
+  const CATEGORY = "Barber Shop";
   const CITIES = ["Cairo"];
   const LIMIT_PER_CITY = 5;
   const NO_WEBSITE_ONLY = true; // Set to true to ONLY scrape locations WITHOUT a website
